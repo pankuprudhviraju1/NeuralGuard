@@ -1,6 +1,8 @@
-# AIShield — Adaptive AI Threat-Response Dashboard
+# NeuralGuard
 
-A React dashboard prototype for visualizing model-integrity signals, anomaly scores, attack alerts, and adaptive containment actions. Built for the Thales GenTech India Hackathon 2025.
+**Investigate a simulated threat to an AI model.** Submit a sample inference request in this React dashboard, inspect the anomaly score and follow the alert through containment and recovery. Built for the Thales GenTech India Hackathon 2025.
+
+[Dashboard code](src/App.js) · [Simulation flow](#architecture) · [Prototype limits](#prototype-boundary)
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white) ![Status](https://img.shields.io/badge/status-interactive%20prototype-7C3AED)
 
@@ -16,8 +18,8 @@ A React dashboard prototype for visualizing model-integrity signals, anomaly sco
 ## Run locally
 
 ```bash
-git clone https://github.com/pankuprudhviraju1/AIShield.git
-cd AIShield
+git clone https://github.com/pankuprudhviraju1/NeuralGuard.git
+cd NeuralGuard
 npm install
 npm start
 ```
@@ -46,3 +48,7 @@ A production implementation would move inference and policy enforcement to authe
 ## Tech
 
 React 18, JavaScript, Lucide icons, and a lightweight Create React App runtime.
+
+---
+
+[NeuralGuard on GitHub](https://github.com/pankuprudhviraju1/NeuralGuard) · [Prudhvi Raju Panku](https://github.com/pankuprudhviraju1) · [LinkedIn](https://www.linkedin.com/in/p-prudhvi-raju/)
